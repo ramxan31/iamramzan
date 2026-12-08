@@ -7,9 +7,9 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 import Logo from "@/components/Logo";
 
 const NAV_LINKS = [
-  { label: "About", href: "/#about" },
+  { label: "About", href: "/about" },
   { label: "Tech Stack", href: "/#tech-stack" },
-  { label: "AI & Full-Stack Projects", href: "/#projects" },
+  { label: "Projects", href: "/projects" },
   { label: "Architecture & Process", href: "/#process" },
 ];
 

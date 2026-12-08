@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" rx="16" fill="#09090b"/>
+  <rect x="0.5" y="0.5" width="799" height="449" rx="15.5" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect width="800" height="36" rx="16" fill="#18181b"/>
+  <rect y="20" width="800" height="16" fill="#18181b"/>
+  <circle cx="20" cy="18" r="5" fill="#ef4444" fill-opacity="0.8"/>
+  <circle cx="36" cy="18" r="5" fill="#f59e0b" fill-opacity="0.8"/>
+  <circle cx="52" cy="18" r="5" fill="#10b981" fill-opacity="0.8"/>
+  <rect x="230" y="9" width="340" height="18" rx="6" fill="#09090b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="400" y="21" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">dawasphere.app · Pharmacy &amp; POS Suite</text>
+
+  <!-- 4 Platform Badges -->
+  <rect x="24" y="54" width="176" height="62" rx="10" fill="#111115" stroke="#10b981" stroke-opacity="0.25"/>
+  <text x="40" y="78" fill="#34d399" font-family="monospace" font-size="10">WEB PORTAL</text>
+  <text x="40" y="100" fill="#fafafa" font-family="sans-serif" font-weight="600" font-size="14">Next.js Store</text>
+
+  <rect x="216" y="54" width="176" height="62" rx="10" fill="#111115" stroke="#06b6d4" stroke-opacity="0.25"/>
+  <text x="232" y="78" fill="#22d3ee" font-family="monospace" font-size="10">DESKTOP POS</text>
+  <text x="232" y="100" fill="#fafafa" font-family="sans-serif" font-weight="600" font-size="14">SQLite Offline</text>
+
+  <rect x="408" y="54" width="176" height="62" rx="10" fill="#111115" stroke="#8b5cf6" stroke-opacity="0.25"/>
+  <text x="424" y="78" fill="#c4b5fd" font-family="monospace" font-size="10">MOBILE APP</text>
+  <text x="424" y="100" fill="#fafafa" font-family="sans-serif" font-weight="600" font-size="14">Expo Scanner</text>
+
+  <rect x="600" y="54" width="176" height="62" rx="10" fill="#111115" stroke="#f59e0b" stroke-opacity="0.25"/>
+  <text x="616" y="78" fill="#fbbf24" font-family="monospace" font-size="10">AI ENGINE</text>
+  <text x="616" y="100" fill="#fafafa" font-family="sans-serif" font-weight="600" font-size="14">Gemini Rx Sync</text>
+
+  <!-- Inventory & POS Table -->
+  <rect x="24" y="134" width="480" height="296" rx="12" fill="#111115" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="44" y="164" fill="#fafafa" font-family="sans-serif" font-weight="600" font-size="14">Batch &amp; Expiry Inventory</text>
+  <rect x="44" y="182" width="440" height="32" rx="6" fill="#18181b"/>
+  <text x="58" y="202" fill="#71717a" font-family="monospace" font-size="10">MEDICINE · BARCODE · STOCK · STATUS</text>
+
+  <rect x="44" y="224" width="440" height="44" rx="8" fill="#18181b" fill-opacity="0.6"/>
+  <text x="58" y="250" fill="#fafafa" font-family="sans-serif" font-size="12">Amoxicillin 500mg · ZX-89412</text>
+  <rect x="380" y="236" width="88" height="20" rx="10" fill="#10b981" fill-opacity="0.15"/>
+  <text x="424" y="250" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="10">420 IN STOCK</text>
+
+  <rect x="44" y="278" width="440" height="44" rx="8" fill="#18181b" fill-opacity="0.6"/>
+  <text x="58" y="304" fill="#fafafa" font-family="sans-serif" font-size="12">Paracetamol IV · ZX-20411</text>
+  <rect x="380" y="290" width="88" height="20" rx="10" fill="#06b6d4" fill-opacity="0.15"/>
+  <text x="424" y="304" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="10">POS SYNCED</text>
+
+  <rect x="44" y="332" width="440" height="44" rx="8" fill="#18181b" fill-opacity="0.6"/>
+  <text x="58" y="358" fill="#fafafa" font-family="sans-serif" font-size="12">Insulin Glargine · Cold Chain</text>
+  <rect x="380" y="344" width="88" height="20" rx="10" fill="#f59e0b" fill-opacity="0.15"/>
+  <text x="424" y="358" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="10">REORDER</text>
+
+  <!-- Right Panel: Barcode & Agenda Jobs -->
+  <rect x="520" y="134" width="256" height="296" rx="12" fill="#111115" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="540" y="164" fill="#fafafa" font-family="sans-serif" font-weight="600" font-size="14">ZXing Barcode Checkout</text>
+  <rect x="540" y="184" width="216" height="90" rx="10" fill="#09090b" stroke="#10b981" stroke-opacity="0.3"/>
+  <path d="M570 205 V250 M582 205 V250 M590 205 V250 M604 205 V250 M614 205 V250 M628 205 V250 M636 205 V250 M652 205 V250 M662 205 V250 M678 205 V250 M692 205 V250 M710 205 V250" stroke="#e4e4e7" stroke-width="3"/>
+  <line x1="556" y1="228" x2="740" y2="228" stroke="#10b981" stroke-width="2"/>
+  <text x="540" y="302" fill="#34d399" font-family="monospace" font-size="10">AGENDA BACKGROUND JOBS</text>
+  <text x="540" y="326" fill="#a1a1aa" font-family="sans-serif" font-size="11">• Expiry alerts &amp; reorder triggers</text>
+  <text x="540" y="348" fill="#a1a1aa" font-family="sans-serif" font-size="11">• Multi-branch SQLite ↔ Mongo sync</text>
+  <text x="540" y="370" fill="#a1a1aa" font-family="sans-serif" font-size="11">• Google Cloud Storage Rx archive</text>
+</svg>
